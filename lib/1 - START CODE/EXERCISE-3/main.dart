@@ -36,7 +36,7 @@ class _TemperatureAppState extends State<TemperatureApp> {
             ),
           ),
           child: showWelcome 
-              ? WelcomeScreen(onStart: switchToConverter)  // ✅ CORRECT: onStart
+              ? WelcomeScreen(onStart: switchToConverter)  
               : TemperatureScreen(),
         ),
       ),
@@ -46,4 +46,5 @@ class _TemperatureAppState extends State<TemperatureApp> {
 
 void main() {
   runApp(const TemperatureApp());
+
 }
